@@ -4,21 +4,13 @@ Static site for https://paz.team, served by GitHub Pages from `main` (custom dom
 
 | Page | French (main) | English |
 |---|---|---|
-| Paz Lab (home) | `/index.html` | `/en/index.html` |
+| Home | `/index.html` | `/en/index.html` |
 | Apps and AI agents | `/apps/index.html` | `/en/apps/index.html` |
 
 `/fr/` redirects to `/`. Shared styles are in `assets/site.css`. When you change copy on one language, change the other page too.
 
-## Adding photos
+## Photos
 
-Each photo slot is a `<div class="photo-todo" ...>` block (home page, "Réalisations" / "Work"). To fill one:
+Photos live in `assets/photos/` as WebP. Build cards (home page, "Réalisations" / "Work") use 4:5 images at 960 x 1200, about 100 KB each. The round portrait is 168 x 168.
 
-1. Put the image in `assets/photos/` (landscape, about 1600 x 1000, JPG under 300 KB), for example `assets/photos/go2.jpg`.
-2. Replace the whole `<div class="photo-todo" ...>...</div>` block, in both `index.html` and `en/index.html`, with:
-
-```html
-<img class="photo" src="/assets/photos/go2.jpg" alt="Unitree Go2 robot dog with its Jetson Orin" loading="lazy">
-```
-
-For the portrait in the "who" block, replace `<div class="avatar" ...>...</div>` with
-`<img class="avatar" src="/assets/photos/alexandre.jpg" alt="Alexandre Bouchard" style="object-fit:cover">`.
+To add or swap a build photo, export a 4:5 image at 960 x 1200 (WebP, quality around 78), put it in `assets/photos/`, and point the card's `<img class="photo">` to it in both `index.html` and `en/index.html`, with alt text in each language.
