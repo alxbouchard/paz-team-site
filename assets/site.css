@@ -54,12 +54,10 @@ header{
 }
 .btn:hover{transform:translateY(-2px)}
 .btn-main{background:var(--accent);color:var(--bg);padding:16px 30px;font-size:1.05rem}
-.btn-ghost{color:var(--text);padding:15px 26px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);font-size:1rem}
-.btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent)}
 .menu .btn-small{background:var(--accent);color:var(--bg);padding:8px 16px;font-size:.85rem}
 .menu .btn-small:hover{color:var(--bg)}
 
-section{max-width:var(--max);margin:0 auto;padding:96px 28px}
+section{max-width:var(--max);margin:0 auto;padding:120px 28px}
 section + section{border-top:1px solid var(--line)}
 .kicker{
   font-size:.8rem;letter-spacing:.28em;color:var(--accent);
@@ -81,79 +79,53 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.12;letter-spacing:-.02em;fon
 .hero .tag{margin-top:28px;font-size:clamp(1.05rem,2vw,1.35rem);color:var(--muted);max-width:38ch}
 .actions{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 
-/* ---- what PAZ builds ---- */
-.services{margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
-.services div{border-top:2px solid var(--accent);padding-top:20px}
-.services .num{font-size:.78rem;color:var(--muted);letter-spacing:.2em}
-.services h3{font-size:1.2rem;margin:8px 0 8px;line-height:1.25}
-.services p{color:var(--muted);font-size:.97rem}
+/* ---- PAZ Team ---- */
+.lead + .lead{margin-top:12px}
+.statement{margin-top:40px;font-size:clamp(1.3rem,3vw,2rem);font-weight:700;line-height:1.3;max-width:30ch;color:var(--accent)}
 
-/* ---- software on home ---- */
-.sub-title{font-size:.85rem;letter-spacing:.28em;color:var(--muted);text-transform:uppercase;font-weight:700;margin:56px 0 20px}
-.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.mini{
-  display:flex;gap:16px;align-items:flex-start;text-decoration:none;
-  background:var(--bg-card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;
-  transition:border-color .2s,transform .2s;
+/* ---- work ---- */
+.cards{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--bg-card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:20px;padding:24px 22px}
+.card .where{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
+.card h3{font-size:1.12rem;line-height:1.3;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.aside{margin-top:32px;color:var(--muted)}
+.aside a{color:var(--text);white-space:nowrap}
+.x-follow{
+  display:inline-flex;align-items:center;gap:10px;margin-top:22px;text-decoration:none;
+  color:var(--text);font-weight:600;padding:12px 20px;border-radius:999px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);transition:box-shadow .2s,color .2s;
 }
-.mini:hover{border-color:rgba(255,255,255,.22);transform:translateY(-2px)}
-.mini img{width:52px;height:52px;border-radius:12px;flex-shrink:0;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
-.mini h3{font-size:1.02rem;line-height:1.25}
-.mini .kind{font-size:.7rem;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;font-weight:700;margin-top:2px}
-.mini p{color:var(--muted);font-size:.9rem;margin-top:6px;line-height:1.5}
-.see-all{display:inline-block;margin-top:22px;color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid var(--accent)}
+.x-follow:hover{box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent)}
+.x-follow svg{width:16px;height:16px}
+.x-follow b{color:var(--accent);font-weight:600}
 
-/* ---- ways to work together ---- */
-.ways{margin-top:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-.way{
-  background:var(--bg-card);border:1px solid var(--line);border-radius:22px;
-  padding:28px 24px;display:flex;flex-direction:column;
-}
-.way h3{font-size:1.2rem;line-height:1.25;letter-spacing:-.01em}
-.way .price{margin-top:14px;font-size:1.55rem;font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.15}
-.way .price-note{color:var(--muted);font-size:.85rem;margin-top:4px}
-.way p.what{margin-top:16px;color:var(--muted);font-size:.96rem}
-.fine{margin-top:18px;color:var(--muted);font-size:.88rem}
-
-/* ---- proof ---- */
-.builds{margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.build{background:var(--bg-card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.build .body{padding:24px 26px 28px}
-.build h3{font-size:1.25rem;margin-bottom:8px}
-.build p{color:var(--muted)}
-.build .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;list-style:none}
-.build .tags li{font-size:.78rem;letter-spacing:.06em;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
-.who{
-  margin-top:40px;display:flex;gap:22px;align-items:center;
-  background:var(--bg-soft);border:1px solid var(--line);border-radius:22px;padding:26px 28px;
-}
-.who p{color:var(--muted)}
-.who strong{color:var(--text)}
-
-/* ---- process ---- */
-.steps{margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;list-style:none;counter-reset:s}
-.steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:22px;position:relative}
-.steps li::before{
-  content:counter(s);position:absolute;top:-17px;left:0;
-  width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--bg);
-  font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem;
-}
-.steps h3{font-size:1.15rem;margin:10px 0 6px}
-.steps p{color:var(--muted);font-size:.97rem}
+/* ---- work together ---- */
+.two{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.panel{background:var(--bg-card);border:1px solid var(--line);border-radius:22px;padding:32px 30px;display:flex;flex-direction:column}
+.panel.accent{border-color:var(--accent);background:linear-gradient(180deg,rgba(232,255,71,.07),rgba(232,255,71,.01))}
+.panel h3{font-size:1.3rem;margin-bottom:18px}
+.panel > p{color:var(--muted);font-size:1.05rem;flex:1}
+.panel .btn{margin-top:28px;align-self:flex-start}
+.prices{list-style:none}
+.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.prices li:first-child{border-top:none;padding-top:0}
+.prices span{color:var(--text)}
+.prices b{color:var(--accent);white-space:nowrap;font-weight:700}
+.fine{margin-top:16px;color:var(--muted);font-size:.85rem}
+.prod{margin-top:36px;color:var(--muted);font-size:1.05rem;max-width:64ch}
+.prod strong{color:var(--text)}
 
 /* ---- contact ---- */
-.contact{text-align:left}
 .contact h2{font-size:clamp(2rem,5vw,3.4rem);max-width:18ch}
 .contact .mail{
-  display:inline-block;margin-top:14px;color:var(--text);font-weight:600;
-  font-size:clamp(1.1rem,2.4vw,1.5rem);text-decoration:none;border-bottom:2px solid var(--accent);
+  display:inline-block;color:var(--text);font-weight:600;
+  font-size:clamp(1.1rem,2.4vw,1.4rem);text-decoration:none;border-bottom:2px solid var(--accent);
 }
 .contact .mail:hover{color:var(--accent)}
-.contact .or{margin-top:20px;color:var(--muted)}
-.contact .help{margin-top:30px;color:var(--muted);max-width:56ch}
-.contact .free{margin-top:14px;color:var(--text);font-weight:600}
-.contact .help ul{margin-top:10px;padding-left:20px}
-.contact .loc{margin-top:36px;color:var(--muted);font-size:.9rem;letter-spacing:.12em}
+.contact .or{margin-top:22px;color:var(--muted)}
+.contact .help{margin-top:22px;color:var(--muted);max-width:56ch}
+.contact .loc{margin-top:40px;color:var(--muted);font-size:.85rem;letter-spacing:.12em}
 
 /* ---- apps page ---- */
 .page-head{padding-bottom:40px}
@@ -212,62 +184,21 @@ footer{border-top:1px solid var(--line)}
 .foot a:hover{color:var(--accent)}
 
 @media(max-width:960px){
-  .services{grid-template-columns:1fr 1fr}
-  .ways{grid-template-columns:1fr;max-width:600px}
-  .steps{grid-template-columns:1fr 1fr;row-gap:44px}
+  .cards{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr}
   .proj-grid{grid-template-columns:1fr 1fr}
   .menu .hide-md{display:none}
 }
 @media(max-width:720px){
-  section{padding:68px 20px}
+  section{padding:80px 20px}
   .bar{padding:12px 18px}
   .wordmark{letter-spacing:.22em;gap:10px;font-size:1rem}
   .wordmark img{height:28px}
   .menu{gap:14px}
   .menu .hide-sm{display:none}
   .hero{min-height:auto;padding-top:72px;padding-bottom:80px}
-  .services,.ways,.builds,.proj-grid,.minis{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
-  .who{flex-direction:column;align-items:flex-start}
-  .actions .btn{width:100%;text-align:center}
+  .cards,.proj-grid{grid-template-columns:1fr}
+  .panel{padding:26px 22px}
+  .prices li{flex-direction:column;gap:2px}
+  .actions .btn,.panel .btn{width:100%;text-align:center}
 }
-.partner{
-  margin-top:56px;padding:6px 30px 34px;border-radius:24px;
-  border:1px solid var(--accent);background:linear-gradient(180deg,rgba(232,255,71,.06),rgba(232,255,71,0));
-}
-.partner .sub-title{color:var(--accent);margin-top:28px;margin-bottom:8px}
-.partner-lead{color:var(--text);font-size:1.1rem;margin-bottom:24px;max-width:60ch}
-.partner .ways{margin-top:0}
-.partner .way{background:rgba(12,12,13,.6)}
-.partner .actions{margin-top:26px}
-@media(max-width:720px){.partner{padding:4px 18px 24px}}
-.facts{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none}
-.facts li{background:var(--bg-card);border:1px solid var(--line);border-radius:18px;padding:22px 22px;color:var(--muted);font-size:.96rem}
-.facts strong{display:block;color:var(--text);font-size:1.05rem;margin-bottom:6px}
-.statement{margin-top:40px;font-size:clamp(1.3rem,3vw,2rem);font-weight:700;line-height:1.3;max-width:30ch;color:var(--accent)}
-@media(max-width:960px){.facts{grid-template-columns:1fr}}
-.lead a{color:var(--text)}
-.partner + .sub-title{margin-top:56px}
-.facts + .statement{margin-top:40px}
-#ensemble > .facts,#together > .facts{margin-top:0}
-.xlinks{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.88rem}
-.xlinks a{color:var(--accent);text-decoration:none}
-.xlinks a:hover{text-decoration:underline}
-.services a,.who a{color:var(--text)}
-@media(max-width:960px){.builds{grid-template-columns:1fr 1fr}}
-@media(max-width:720px){.builds{grid-template-columns:1fr}}
-.past-lead{color:var(--muted);max-width:62ch;margin:-6px 0 22px}
-.past{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.build.text{border-left:3px solid var(--accent)}
-.build .where{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px}
-@media(max-width:720px){.past{grid-template-columns:1fr}}
-.x-follow{
-  display:inline-flex;align-items:center;gap:10px;margin-top:26px;text-decoration:none;
-  color:var(--text);font-weight:600;padding:12px 20px;border-radius:999px;
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);transition:box-shadow .2s,color .2s;
-}
-.x-follow:hover{box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent)}
-.x-follow svg{width:16px;height:16px}
-.x-follow b{color:var(--accent);font-weight:600}
-.builds .build.text .body{display:flex;flex-direction:column;height:100%}
-.builds .build.text .tags{margin-top:auto;padding-top:14px}
