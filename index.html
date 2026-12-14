@@ -1,534 +1,293 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAZ — Des idées aux résultats | Ideas into results — Montréal</title>
-<meta name="description" content="PAZ transforme les idées en solutions concrètes : apps iOS (A3 Atlas Scanner, FOTO Smart Photo Organizer, Moments) et agents IA sur mesure pour entreprises (Luigi pour Option Plomberie, Omer pour Omerco) conçus et livrés à Montréal. No pitch. No noise. Just execution.">
-<meta name="keywords" content="PAZ, Montréal, exécution, studio, apps iOS, A3 Atlas Scanner, FOTO Smart Photo Organizer, Moments Photos en famille, proche aidant, Option Plomberie, Omerco, maison modulaire, réseaux sociaux agentiques, OpenClaw, agent IA, Telegram, Luigi, Omer, site web, Cloudflare, SEO local, LiDAR, photo organizer, execution studio, app developer">
-<meta name="author" content="PAZ">
+<title>Paz Lab | Prototypes et R&amp;D matériel, région de Montréal</title>
+<meta name="description" content="Paz Lab conçoit et construit votre prototype pour vous : électronique, ESP32, firmware, pièces imprimées 3D, robotique et IA. Pour les gens et les entreprises sans équipe de R&amp;D. Forfaits à prix clair, région de Montréal.">
+<meta name="author" content="Alexandre Bouchard">
 <link rel="canonical" href="https://paz.team/">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
+<link rel="alternate" hreflang="fr-CA" href="https://paz.team/">
+<link rel="alternate" hreflang="en-CA" href="https://paz.team/en/">
+<link rel="alternate" hreflang="x-default" href="https://paz.team/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://paz.team/">
-<meta property="og:title" content="PAZ — Des idées aux résultats | Ideas into results">
-<meta property="og:description" content="No pitch. No noise. Just execution. — Pas de pitch. Pas de bruit. Juste l'exécution.">
+<meta property="og:title" content="Paz Lab | De votre idée à un prototype qui marche">
+<meta property="og:description" content="R&amp;D matériel à forfait : électronique, firmware, impression 3D, robotique et IA. Région de Montréal.">
 <meta property="og:image" content="https://paz.team/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://paz.team/og-image.png">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:locale:alternate" content="en_CA">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://paz.team/og-image.png">
 <meta name="theme-color" content="#0c0c0d">
+<link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "PAZ",
+  "@type": "ProfessionalService",
+  "name": "Paz Lab",
+  "alternateName": "PAZ",
   "url": "https://paz.team/",
-  "description": "PAZ turns ideas into real things. No pitch. No noise. Just execution.",
-  "email": "support@paz.team",
+  "logo": "https://paz.team/android-chrome-512x512.png",
+  "description": "R&D matériel et prototypage à forfait : électronique, firmware, impression 3D, robotique et intégration IA.",
+  "email": "alex@paz.team",
+  "founder": {"@type": "Person", "name": "Alexandre Bouchard"},
   "sameAs": ["https://x.com/paz_al3x"],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Montréal",
-    "addressRegion": "QC",
-    "addressCountry": "CA"
+  "areaServed": "CA",
+  "address": {"@type": "PostalAddress", "addressLocality": "Montréal", "addressRegion": "QC", "addressCountry": "CA"},
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Forfaits Paz Lab",
+    "itemListElement": [
+      {"@type": "Offer", "name": "Étude de faisabilité", "price": "1500", "priceCurrency": "CAD"},
+      {"@type": "Offer", "name": "Preuve de concept en 30 jours", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "5000", "maxPrice": "9000", "priceCurrency": "CAD"}},
+      {"@type": "Offer", "name": "Prototype avancé", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "12000", "maxPrice": "25000", "priceCurrency": "CAD"}}
+    ]
   }
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "PAZ Projects",
-  "itemListElement": [
-    {
-      "@type": "SoftwareApplication",
-      "position": 1,
-      "name": "A3 Atlas Scanner",
-      "operatingSystem": "iOS",
-      "applicationCategory": "ProductivityApplication",
-      "url": "https://apps.apple.com/us/app/a3-atlas-scanner/id6787545744",
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
-    },
-    {
-      "@type": "SoftwareApplication",
-      "position": 2,
-      "name": "FOTO - Smart Photo Organizer",
-      "operatingSystem": "iOS",
-      "applicationCategory": "PhotoApplication",
-      "url": "https://apps.apple.com/us/app/foto-smart-photo-organizer/id6754541815",
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
-    },
-    {
-      "@type": "SoftwareApplication",
-      "position": 3,
-      "name": "Moments – Photos en famille",
-      "operatingSystem": "iOS",
-      "applicationCategory": "LifestyleApplication",
-      "url": "https://apps.apple.com/ca/app/moments-photos-en-famille/id6804938053",
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}
-    },
-    {
-      "@type": "Service",
-      "position": 4,
-      "name": "Luigi — agent IA d'Option Plomberie",
-      "serviceType": "Agent IA sur mesure",
-      "provider": {
-        "@type": "Organization",
-        "name": "PAZ",
-        "url": "https://paz.team"
-      },
-      "areaServed": "CA",
-      "description": "Agent IA OpenClaw bâti sur mesure par PAZ pour Option Plomberie, utilisé chaque jour via Telegram depuis plus de 6 mois : facturation, suivi des courriels, assistance technique sur le terrain. Luigi a aussi créé et configuré le site optionplomberie.ca, SEO compris, en moins de 30 minutes.",
-      "url": "https://optionplomberie.ca"
-    },
-    {
-      "@type": "Service",
-      "position": 5,
-      "name": "Omer — agent IA d'Omerco",
-      "serviceType": "Agent IA sur mesure",
-      "provider": {
-        "@type": "Organization",
-        "name": "PAZ",
-        "url": "https://paz.team"
-      },
-      "areaServed": "CA",
-      "description": "Agent IA OpenClaw bâti sur mesure par PAZ pour Omerco, utilisé chaque jour via Telegram depuis plus de 6 mois : analyse et compréhension de plans de construction. Omer a aussi créé et configuré le site omerco.com, SEO compris, en moins de 30 minutes. Réseaux sociaux gérés par agents IA.",
-      "url": "https://omerco.com"
-    }
-  ]
-}
-</script>
-<style>
-  :root{
-    --bg:#0c0c0d;
-    --bg-soft:#141416;
-    --text:#f4f2ee;
-    --muted:#9a968f;
-    --accent:#e8ff47;
-    --line:#26262a;
-    --max:1080px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
-    -webkit-font-smoothing:antialiased;
-    line-height:1.6;
-  }
-  ::selection{background:var(--accent);color:var(--bg)}
-
-  /* ---- language switching ---- */
-  html[data-lang="fr"] [lang="en"]{display:none}
-  html[data-lang="en"] [lang="fr"]{display:none}
-
-  /* ---- header ---- */
-  header{
-    position:fixed;inset:0 0 auto 0;z-index:10;
-    display:flex;justify-content:space-between;align-items:center;
-    padding:20px 28px;
-    background:linear-gradient(to bottom,rgba(12,12,13,.92),rgba(12,12,13,0));
-    backdrop-filter:blur(6px);
-  }
-  .wordmark{
-    display:flex;align-items:center;gap:12px;
-    font-weight:800;font-size:1.2rem;letter-spacing:.35em;
-    color:var(--text);text-decoration:none;
-  }
-  .wordmark img{height:34px;width:auto;display:block}
-  .menu{display:flex;align-items:center;gap:26px}
-  .menu a{
-    color:var(--muted);text-decoration:none;font-size:.88rem;
-    letter-spacing:.12em;transition:color .2s;
-  }
-  .menu a:hover{color:var(--accent)}
-  .lang-toggle{
-    background:none;border:1px solid var(--line);color:var(--muted);
-    font:inherit;font-size:.8rem;letter-spacing:.15em;
-    padding:8px 16px;border-radius:999px;cursor:pointer;
-    transition:all .2s;
-  }
-  .lang-toggle:hover{border-color:var(--accent);color:var(--accent)}
-  .menu a.x-link{display:flex;align-items:center;padding:4px}
-  .x-link svg{width:17px;height:17px;display:block}
-  .contact .xline{margin-top:28px;color:var(--muted);font-size:1rem}
-  .contact .xline a{color:var(--text);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s,border-color .2s}
-  .contact .xline a:hover{color:var(--accent);border-color:var(--accent)}
-  .contact .xline svg{width:15px;height:15px}
-  footer a{color:var(--muted);text-decoration:none}
-  footer a:hover{color:var(--accent)}
-
-  section{max-width:var(--max);margin:0 auto;padding:110px 28px}
-
-  /* ---- hero ---- */
-  .hero{
-    min-height:100svh;display:flex;flex-direction:column;justify-content:center;
-    padding-top:140px;
-  }
-  .hero h1{
-    font-size:clamp(2.6rem,7.5vw,5.5rem);
-    font-weight:800;line-height:1.04;letter-spacing:-.02em;
-    max-width:14ch;
-  }
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero p.tag{
-    margin-top:28px;font-size:clamp(1.05rem,2vw,1.35rem);
-    color:var(--muted);max-width:38ch;
-  }
-  .hero .cta{
-    margin-top:44px;display:inline-block;width:max-content;
-    background:var(--accent);color:var(--bg);text-decoration:none;
-    font-weight:700;font-size:1rem;letter-spacing:.05em;
-    padding:16px 34px;border-radius:999px;
-    transition:transform .15s;
-  }
-  .hero .cta:hover{transform:translateY(-2px)}
-
-  /* ---- manifesto ---- */
-  .manifesto{border-top:1px solid var(--line)}
-  .manifesto p{
-    font-size:clamp(1.4rem,3.4vw,2.3rem);
-    font-weight:600;line-height:1.35;max-width:26ch;
-  }
-  .manifesto p strong{color:var(--accent);font-weight:700}
-
-  /* ---- pillars ---- */
-  .pillars{border-top:1px solid var(--line)}
-  .pillars h2, .contact h2{
-    font-size:.85rem;letter-spacing:.3em;color:var(--muted);
-    text-transform:uppercase;margin-bottom:52px;font-weight:600;
-  }
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-  .card{border-top:2px solid var(--accent);padding-top:22px}
-  .card .num{font-size:.8rem;color:var(--muted);letter-spacing:.2em}
-  .card h3{font-size:1.35rem;margin:10px 0 12px;font-weight:700}
-  .card p{color:var(--muted);font-size:.98rem}
-
-  /* ---- projects ---- */
-  .projects{border-top:1px solid var(--line)}
-  .projects h2{
-    font-size:.85rem;letter-spacing:.3em;color:var(--muted);
-    text-transform:uppercase;margin-bottom:18px;font-weight:600;
-  }
-  .projects .intro{color:var(--muted);margin-bottom:48px;max-width:52ch}
-  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  @media(max-width:960px){.proj-grid{grid-template-columns:1fr 1fr;gap:28px}}
-  .proj{
-    cursor:pointer;
-    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
-    border:1px solid rgba(255,255,255,.09);border-radius:28px;
-    padding:32px 28px;display:flex;flex-direction:column;gap:20px;
-    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
-  }
-  .proj:hover{
-    transform:translateY(-5px);
-    border-color:rgba(255,255,255,.18);
-    box-shadow:0 24px 48px rgba(0,0,0,.5);
-  }
-  .proj-head{display:flex;align-items:center;gap:20px}
-  .proj-icon{
-    width:72px;height:72px;border-radius:18px;flex-shrink:0;
-    box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08);
-  }
-  .proj-id h3{font-size:1.25rem;font-weight:700;letter-spacing:-.02em;line-height:1.2}
-  .proj-tag{font-size:.75rem;letter-spacing:.14em;color:var(--muted);margin-top:5px;text-transform:uppercase}
-  .free-badge{
-    display:inline-block;margin-top:9px;
-    background:var(--accent);color:var(--bg);
-    font-size:.72rem;font-weight:800;letter-spacing:.14em;
-    padding:4px 12px;border-radius:999px;
-  }
-  .proj p{color:var(--muted);font-size:.97rem;line-height:1.65;flex:1}
-  .proj .store{
-    display:inline-flex;align-items:center;gap:8px;width:max-content;
-    background:#0071e3;color:#fff;text-decoration:none;
-    font-weight:600;font-size:.95rem;letter-spacing:.01em;
-    padding:12px 24px;border-radius:999px;
-    transition:background .2s;
-  }
-  .proj .store:hover{background:#0077ed}
-  .proj .store svg{width:15px;height:18px;display:block}
-  .proj .store.web{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
-  .proj .store.web:hover{background:rgba(255,255,255,.08)}
-  .proj .store.web svg{width:16px;height:16px}
-  .speed-badge{
-    display:inline-block;margin-top:9px;
-    color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);
-    font-size:.72rem;font-weight:800;letter-spacing:.14em;
-    padding:4px 12px;border-radius:999px;
-  }
-  .proj.agent .free-badge{white-space:nowrap}
-  .proj.agent .agent-desc{color:var(--text);flex:none}
-  .proj.agent .agent-extra{color:var(--muted);flex:none;font-size:.93rem;margin-top:-8px}
-  .proj.agent .agent-tg{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.9rem;margin-top:auto}
-  .proj.agent .agent-tg svg{width:16px;height:16px;color:#2aabee;flex-shrink:0}
-  .proj.agent .also{display:flex;align-items:center;gap:8px;border-top:1px solid rgba(255,255,255,.09);padding-top:16px;color:var(--muted);text-decoration:none;font-size:.85rem;transition:color .2s}
-  .proj.agent .also:hover{color:var(--accent)}
-  .proj.agent .also svg{width:14px;height:14px;flex-shrink:0;align-self:flex-start;margin-top:3px}
-  .proj.agent .also u{text-decoration:none;color:var(--text);border-bottom:1px solid var(--line)}
-  .proj.agent .also:hover u{color:var(--accent);border-color:var(--accent)}
-  .proj .proj-note{color:var(--text);font-size:.9rem;line-height:1.55;flex:0;border-left:2px solid var(--accent);padding-left:12px}
-  @media(max-width:720px){
-    .proj-grid{grid-template-columns:1fr}
-    .proj{padding:30px 26px}
-    .proj-icon{width:68px;height:68px;border-radius:16px}
-  }
-
-  /* ---- contact ---- */
-  .contact{border-top:1px solid var(--line)}
-  .contact .big{
-    font-size:clamp(1.8rem,4.5vw,3.2rem);font-weight:800;
-    line-height:1.15;letter-spacing:-.01em;margin-bottom:36px;max-width:20ch;
-  }
-  .contact a.mail{
-    color:var(--accent);text-decoration:none;font-size:clamp(1.1rem,2.4vw,1.6rem);
-    font-weight:600;border-bottom:2px solid var(--accent);padding-bottom:3px;
-  }
-  .contact .loc{margin-top:40px;color:var(--muted);font-size:.95rem;letter-spacing:.1em}
-
-  footer{
-    border-top:1px solid var(--line);
-    max-width:var(--max);margin:0 auto;
-    padding:34px 28px;display:flex;justify-content:space-between;
-    color:var(--muted);font-size:.85rem;letter-spacing:.08em;
-  }
-
-  @media(max-width:720px){
-    .grid{grid-template-columns:1fr}
-    section{padding:80px 22px}
-    footer{flex-direction:column;gap:8px}
-    header{padding:16px 18px}
-    .wordmark{letter-spacing:.25em;gap:10px}
-    .menu{gap:16px}
-    .menu a{letter-spacing:.06em}
-    .lang-toggle{padding:7px 12px}
-  }
-  @media(prefers-reduced-motion:no-preference){
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
-    .reveal.on{opacity:1;transform:none}
-  }
-</style>
 </head>
 <body>
 
 <header>
-  <a class="wordmark" href="#top"><img src="paz-logo-blanc.png" alt="Logo PAZ">PAZ</a>
-  <nav class="menu">
-    <a href="#projects" lang="fr">Projets</a>
-    <a href="#projects" lang="en">Projects</a>
-    <a href="#contact">Contact</a>
-    <a class="x-link" href="https://x.com/paz_al3x" target="_blank" rel="me noopener" aria-label="PAZ sur X (@paz_al3x)" title="@paz_al3x"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-    <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
-  </nav>
+  <div class="bar">
+    <a class="wordmark" href="/"><img src="/paz-logo-blanc.png" alt="" width="32" height="32">PAZ <small>LAB</small></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a class="hide-sm" href="#forfaits">Forfaits</a>
+      <a class="hide-sm" href="#realisations">Réalisations</a>
+      <a class="hide-md hide-sm" href="/apps/">Apps et agents IA</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en" title="English version">EN</a>
+      <a class="btn btn-small" href="#contact">Réserver un appel</a>
+    </nav>
+  </div>
 </header>
 
-<main id="top">
+<main>
 
-  <!-- HERO -->
-  <section class="hero">
-    <h1 lang="fr">PAZ transforme les idées en <em>résultats.</em></h1>
-    <h1 lang="en">PAZ turns ideas into <em>real things.</em></h1>
-
-    <p class="tag" lang="fr">Pas de pitch. Pas de bruit. Juste l'exécution.</p>
-    <p class="tag" lang="en">No pitch. No noise. Just execution.</p>
-
-    <a class="cta" href="#contact" lang="fr">Bâtissons quelque chose</a>
-    <a class="cta" href="#contact" lang="en">Let's build something</a>
-  </section>
-
-  <!-- MANIFESTO -->
-  <section class="manifesto reveal">
-    <p lang="fr">Nous identifions les vraies opportunités, assemblons les bons outils et les bonnes personnes, et exécutons avec clarté. <strong>Sans ego, sans distraction. Juste des résultats.</strong></p>
-    <p lang="en">We identify real opportunities, assemble the right tools and people, and execute with clarity. <strong>No ego, no noise, no distractions. Just results.</strong></p>
-  </section>
-
-  <!-- PILLARS -->
-  <section class="pillars reveal">
-    <h2 lang="fr">Notre approche</h2>
-    <h2 lang="en">Our approach</h2>
-    <div class="grid">
-      <div class="card">
-        <div class="num">01</div>
-        <h3 lang="fr">Identifier</h3>
-        <h3 lang="en">Identify</h3>
-        <p lang="fr">Repérer les opportunités réelles — pas les tendances, pas les modes. Ce qui mérite d'être construit.</p>
-        <p lang="en">Spot real opportunities — not trends, not hype. What actually deserves to be built.</p>
+  <div class="hero-wrap">
+    <section class="hero">
+      <p class="kicker">Paz Lab · R&amp;D matériel à forfait</p>
+      <h1>De votre idée à un prototype qui marche. <em>Vite.</em></h1>
+      <p class="sub">Vous avez une idée ou un besoin concret, mais pas d'équipe de R&amp;D&nbsp;? <strong>Je conçois et je construis votre prototype</strong>&nbsp;: électronique, firmware, pièces imprimées 3D, robotique et IA. Plus vite et moins cher, parce que je travaille avec des agents IA.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="#contact">Réserver un appel</a>
+        <a class="btn btn-ghost" href="#forfaits">Voir les forfaits et les prix</a>
       </div>
-      <div class="card">
-        <div class="num">02</div>
-        <h3 lang="fr">Assembler</h3>
-        <h3 lang="en">Assemble</h3>
-        <p lang="fr">Réunir les bons outils et les bonnes personnes. Rien de plus, rien de moins.</p>
-        <p lang="en">Bring together the right tools and the right people. Nothing more, nothing less.</p>
+      <ul class="chips" aria-label="Ce que je construis">
+        <li>Électronique et cartes ESP32</li>
+        <li>Firmware</li>
+        <li>Pièces imprimées 3D</li>
+        <li>Robotique</li>
+        <li>Drones</li>
+        <li>Vision 3D et capteurs</li>
+        <li>Intégration IA</li>
+      </ul>
+    </section>
+  </div>
+
+  <section id="pourquoi">
+    <p class="kicker">Pourquoi Paz Lab</p>
+    <h2>Votre équipe de R&amp;D, sans avoir à en bâtir une.</h2>
+    <div class="why-grid">
+      <div>
+        <h3>Une seule personne à qui parler</h3>
+        <p>Vous parlez directement à celui qui conçoit et qui construit. Pas d'intermédiaire, pas de réunions inutiles.</p>
       </div>
-      <div class="card">
-        <div class="num">03</div>
-        <h3 lang="fr">Exécuter</h3>
-        <h3 lang="en">Execute</h3>
-        <p lang="fr">Livrer avec clarté et discipline. Faire que les choses arrivent.</p>
-        <p lang="en">Deliver with clarity and discipline. Make things happen.</p>
+      <div>
+        <h3>Plus vite, moins cher</h3>
+        <p>Je travaille avec une équipe d'agents IA qui écrivent du code, comparent des pièces et préparent les tests en parallèle. Moins d'heures à payer, des résultats plus tôt.</p>
+      </div>
+      <div>
+        <h3>Un atelier prêt à construire</h3>
+        <p>Imprimante 3D Bambu Lab H2D, électronique, robot et drones pour tester. On passe de l'idée à l'objet sans attendre un fournisseur.</p>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section class="projects reveal" id="projects">
-    <h2 lang="fr">Projets</h2>
-    <h2 lang="en">Projects</h2>
-    <p class="intro" lang="fr">Des apps conçues, construites et livrées par PAZ, et des agents IA OpenClaw bâtis sur mesure pour chaque entreprise cliente. Ces agents travaillent avec leur équipe tous les jours depuis plus de 6 mois.</p>
-    <p class="intro" lang="en">Apps designed, built and shipped by PAZ, and OpenClaw AI agents custom-built for each client company. These agents have worked with their teams every day for more than 6 months.</p>
-    <div class="proj-grid">
-      <article class="proj" data-href="https://apps.apple.com/us/app/a3-atlas-scanner/id6787545744">
-        <div class="proj-head">
-          <img class="proj-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/20/65/ff206588-444f-7820-bc01-e65a21bbde0d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Icône A3 Atlas Scanner" width="72" height="72" loading="lazy">
-          <div class="proj-id">
-            <h3>A3 Atlas Scanner</h3>
-            <div class="proj-tag" lang="fr">Productivité · iPhone &amp; iPad</div>
-            <div class="proj-tag" lang="en">Productivity · iPhone &amp; iPad</div>
-            <span class="free-badge" lang="fr">GRATUIT</span>
-            <span class="free-badge" lang="en">FREE</span>
-          </div>
-        </div>
-        <p lang="fr">Numérisez une propriété pièce par pièce avec le LiDAR de votre iPhone : plans 2D style architecte, modèles 3D, surfaces et matériaux mesurés — jamais inventés. Export 100&nbsp;% hors ligne, bilingue, aucune collecte de données.</p>
-        <p lang="en">Scan a property room by room with your iPhone's LiDAR: blueprint-style 2D plans, 3D models, measured surfaces and materials — never invented. 100% offline export, bilingual, no data collection.</p>
-        <a class="store" href="https://apps.apple.com/us/app/a3-atlas-scanner/id6787545744" target="_blank" rel="noopener">
-          <svg viewBox="0 0 15 18" fill="currentColor" aria-hidden="true"><path d="M12.44 9.56c.02 2.4 2.1 3.2 2.12 3.21-.02.06-.33 1.14-1.1 2.25-.66.96-1.35 1.92-2.44 1.94-1.07.02-1.41-.63-2.63-.63s-1.6.61-2.61.65c-1.05.04-1.85-1.04-2.52-2-1.37-1.98-2.42-5.6-1.01-8.04.7-1.21 1.95-1.98 3.3-2 1.03-.02 2 .69 2.63.69.63 0 1.81-.85 3.05-.73.52.02 1.98.21 2.92 1.58-.08.05-1.74 1.02-1.71 3.08zM10.41 3.4c.56-.68.93-1.62.83-2.55-.8.03-1.77.53-2.34 1.2-.52.6-.97 1.56-.85 2.48.89.07 1.8-.45 2.36-1.13z"/></svg>
-          <span lang="fr">Télécharger sur l'App&nbsp;Store</span><span lang="en">Download on the App&nbsp;Store</span>
-        </a>
+  <section id="forfaits">
+    <p class="kicker">Forfaits</p>
+    <h2>Trois étapes, des prix clairs.</h2>
+    <p class="lead">Commencez par l'étape qui vous convient. Vous savez ce que vous payez avant que je commence.</p>
+
+    <div class="packs">
+      <article class="pack">
+        <p class="step">Étape 1</p>
+        <h3>Étude de faisabilité</h3>
+        <p class="price">1&nbsp;500&nbsp;$</p>
+        <p class="price-note">Prix fixe</p>
+        <p class="for">Pour savoir si votre idée tient la route avant d'investir.</p>
+        <ul>
+          <li>Un appel pour bien comprendre votre besoin</li>
+          <li>L'approche technique, les pièces et les capteurs à utiliser</li>
+          <li>Les risques, dits franchement</li>
+          <li>Le coût et le délai pour le prototype</li>
+          <li>Un rapport écrit clair, que vous gardez</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact">Commencer par l'étude</a>
       </article>
-      <article class="proj" data-href="https://apps.apple.com/us/app/foto-smart-photo-organizer/id6754541815">
-        <div class="proj-head">
-          <img class="proj-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/71/51/297151a8-220c-36bf-073a-5370beed874c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Icône FOTO Smart Photo Organizer" width="72" height="72" loading="lazy">
-          <div class="proj-id">
-            <h3>FOTO — Smart Photo Organizer</h3>
-            <div class="proj-tag" lang="fr">Photo &amp; vidéo · iPhone &amp; iPad</div>
-            <div class="proj-tag" lang="en">Photo &amp; Video · iPhone &amp; iPad</div>
-            <span class="free-badge" lang="fr">GRATUIT</span>
-            <span class="free-badge" lang="en">FREE</span>
-          </div>
-        </div>
-        <p lang="fr">Vos photos de chantier organisées automatiquement par projet et par emplacement GPS. Rapports PDF complets, sauvegarde Google Drive, fonctionne hors ligne. Gratuit et privé.</p>
-        <p lang="en">Your job-site photos automatically organized by project and GPS location. Complete PDF reports, Google Drive backup, works offline. Free and private.</p>
-        <a class="store" href="https://apps.apple.com/us/app/foto-smart-photo-organizer/id6754541815" target="_blank" rel="noopener">
-          <svg viewBox="0 0 15 18" fill="currentColor" aria-hidden="true"><path d="M12.44 9.56c.02 2.4 2.1 3.2 2.12 3.21-.02.06-.33 1.14-1.1 2.25-.66.96-1.35 1.92-2.44 1.94-1.07.02-1.41-.63-2.63-.63s-1.6.61-2.61.65c-1.05.04-1.85-1.04-2.52-2-1.37-1.98-2.42-5.6-1.01-8.04.7-1.21 1.95-1.98 3.3-2 1.03-.02 2 .69 2.63.69.63 0 1.81-.85 3.05-.73.52.02 1.98.21 2.92 1.58-.08.05-1.74 1.02-1.71 3.08zM10.41 3.4c.56-.68.93-1.62.83-2.55-.8.03-1.77.53-2.34 1.2-.52.6-.97 1.56-.85 2.48.89.07 1.8-.45 2.36-1.13z"/></svg>
-          <span lang="fr">Télécharger sur l'App&nbsp;Store</span><span lang="en">Download on the App&nbsp;Store</span>
-        </a>
+
+      <article class="pack featured">
+        <p class="step">Étape 2</p>
+        <h3>Preuve de concept en 30&nbsp;jours</h3>
+        <p class="price">5&nbsp;000 à 9&nbsp;000&nbsp;$</p>
+        <p class="price-note">Prix confirmé par écrit avant de commencer</p>
+        <p class="for">Pour voir votre idée fonctionner pour vrai, et décider ou convaincre.</p>
+        <ul>
+          <li>Un premier montage qui fonctionne</li>
+          <li>Électronique, firmware et pièces imprimées 3D</li>
+          <li>Démonstration de la fonction principale</li>
+          <li>Ce qui marche et ce qui reste à faire, par écrit</li>
+          <li>Livré en 30&nbsp;jours</li>
+        </ul>
+        <a class="btn btn-main" href="#contact">Parler de ma preuve de concept</a>
       </article>
-      <article class="proj" data-href="https://apps.apple.com/ca/app/moments-photos-en-famille/id6804938053">
-        <div class="proj-head">
-          <img class="proj-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/50/d6/3b50d67d-eeee-a220-1569-b46dd5ef5b69/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="Icône Moments — Photos en famille" width="72" height="72" loading="lazy">
-          <div class="proj-id">
-            <h3>Moments — Photos en famille</h3>
-            <div class="proj-tag" lang="fr">Style de vie · iPhone &amp; iPad</div>
-            <div class="proj-tag" lang="en">Lifestyle · iPhone &amp; iPad</div>
-            <span class="free-badge" lang="fr">GRATUIT</span>
-            <span class="free-badge" lang="en">FREE</span>
-          </div>
-        </div>
-        <p lang="fr">Pour les proches aidants et les personnes aidées. Un espace calme avec de très grands boutons : photos envoyées par la famille, musique choisie, solitaire relaxant, cadre photo. Le proche aidant jumelle l'appareil par code QR et envoie des photos depuis le portail familial sécurisé. Sans publicité, hors ligne.</p>
-        <p lang="en">For caregivers and the people they care for. A calm space with very large buttons: photos sent by family, chosen music, relaxing solitaire, photo frame. The caregiver pairs the device with a QR code and sends photos from the secure family portal. No ads, works offline.</p>
-        <a class="store" href="https://apps.apple.com/ca/app/moments-photos-en-famille/id6804938053" target="_blank" rel="noopener">
-          <svg viewBox="0 0 15 18" fill="currentColor" aria-hidden="true"><path d="M12.44 9.56c.02 2.4 2.1 3.2 2.12 3.21-.02.06-.33 1.14-1.1 2.25-.66.96-1.35 1.92-2.44 1.94-1.07.02-1.41-.63-2.63-.63s-1.6.61-2.61.65c-1.05.04-1.85-1.04-2.52-2-1.37-1.98-2.42-5.6-1.01-8.04.7-1.21 1.95-1.98 3.3-2 1.03-.02 2 .69 2.63.69.63 0 1.81-.85 3.05-.73.52.02 1.98.21 2.92 1.58-.08.05-1.74 1.02-1.71 3.08zM10.41 3.4c.56-.68.93-1.62.83-2.55-.8.03-1.77.53-2.34 1.2-.52.6-.97 1.56-.85 2.48.89.07 1.8-.45 2.36-1.13z"/></svg>
-          <span lang="fr">Télécharger sur l'App&nbsp;Store</span><span lang="en">Download on the App&nbsp;Store</span>
-        </a>
+
+      <article class="pack">
+        <p class="step">Étape 3</p>
+        <h3>Prototype avancé</h3>
+        <p class="price">12&nbsp;000 à 25&nbsp;000&nbsp;$</p>
+        <p class="price-note">Sur soumission</p>
+        <p class="for">Pour un prototype proche du produit final, à montrer à des clients, des investisseurs ou un fabricant.</p>
+        <ul>
+          <li>Carte électronique sur mesure si nécessaire</li>
+          <li>Boîtier et pièces finis</li>
+          <li>IA, vision ou robotique si le projet le demande</li>
+          <li>Tests en conditions réelles</li>
+          <li>Documentation pour préparer la fabrication</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact">Demander une soumission</a>
       </article>
-      <article class="proj agent" data-href="https://optionplomberie.ca">
-        <div class="proj-head">
-          <img class="proj-icon" src="https://optionplomberie.ca/apple-touch-icon.png" alt="Logo Option Plomberie" width="72" height="72" loading="lazy">
-          <div class="proj-id">
-            <h3>Luigi</h3>
-            <div class="proj-tag" lang="fr">Agent IA · Option Plomberie</div>
-            <div class="proj-tag" lang="en">AI agent · Option Plomberie</div>
-            <span class="free-badge" lang="fr">DEPUIS 6+ MOIS</span>
-            <span class="free-badge" lang="en">6+ MONTHS LIVE</span>
-          </div>
+    </div>
+
+    <div class="after">
+      <p><strong>Et après le prototype&nbsp;?</strong> Pour les bons projets, on peut discuter de la suite&nbsp;: petite série, fabrication en usine à Shenzhen, ou un partenariat plutôt qu'un simple contrat.</p>
+    </div>
+    <p class="fine">Prix en dollars canadiens, taxes en sus.</p>
+  </section>
+
+  <section id="realisations">
+    <p class="kicker">Réalisations</p>
+    <h2>Ce que je construis déjà dans mon atelier.</h2>
+    <p class="lead">Les mêmes outils et les mêmes méthodes serviront à votre projet.</p>
+
+    <div class="builds">
+      <article class="build">
+        <div class="photo-todo" role="img" aria-label="Photo à venir : chien robot Unitree Go2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>Photo à venir</span>
         </div>
-        <p class="agent-desc" lang="fr">Agent IA OpenClaw bâti sur mesure pour une entreprise de plomberie de Montréal. Il s'occupe chaque jour de la facturation, du suivi des courriels et de l'assistance technique sur le terrain.</p>
-        <p class="agent-desc" lang="en">Custom OpenClaw AI agent built for a Montréal plumbing company. Every day it handles invoicing, email follow-up and on-site technical support.</p>
-        <div class="agent-tg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13l-4.8-1.5c-1-.3-1.1-1 .2-1.5l18.8-7.2c.9-.3 1.7.2 1.5 1.5z"/></svg><span lang="fr">L'équipe lui parle par Telegram</span><span lang="en">The team talks to it on Telegram</span></div>
-        <a class="also" href="https://optionplomberie.ca" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c1.8 1.8 2.7 4 2.7 6.5S9.8 12.7 8 14.5C6.2 12.7 5.3 10.5 5.3 8S6.2 3.3 8 1.5z"/></svg><span lang="fr">Luigi a aussi créé et configuré le site <u>optionplomberie.ca</u>, SEO compris, en moins de 30&nbsp;minutes.</span><span lang="en">Luigi also built and set up <u>optionplomberie.ca</u>, SEO included, in under 30&nbsp;minutes.</span></a>
-      </article>
-      <article class="proj agent" data-href="https://omerco.com">
-        <div class="proj-head">
-          <img class="proj-icon" src="https://omerco.com/apple-touch-icon.png" alt="Logo Omerco" width="72" height="72" loading="lazy">
-          <div class="proj-id">
-            <h3>Omer</h3>
-            <div class="proj-tag" lang="fr">Agent IA · Omerco</div>
-            <div class="proj-tag" lang="en">AI agent · Omerco</div>
-            <span class="free-badge" lang="fr">DEPUIS 6+ MOIS</span>
-            <span class="free-badge" lang="en">6+ MONTHS LIVE</span>
-          </div>
+        <div class="body">
+          <h3>Chien robot Unitree Go2</h3>
+          <p>Un robot quadrupède piloté par un ordinateur NVIDIA Jetson Orin embarqué, que je programme pour se déplacer et percevoir son environnement.</p>
+          <ul class="tags"><li>Robotique</li><li>Jetson Orin</li><li>IA embarquée</li></ul>
         </div>
-        <p class="agent-desc" lang="fr">Agent IA OpenClaw bâti sur mesure pour un fabricant de maisons modulaires. Spécialiste de l'analyse et de la compréhension de plans de construction.</p>
-        <p class="agent-desc" lang="en">Custom OpenClaw AI agent built for a modular home company. A specialist in reading and understanding construction plans.</p>
-        <p class="agent-extra" lang="fr">En plus&nbsp;: réseaux sociaux gérés par agents IA.</p>
-        <p class="agent-extra" lang="en">Plus: social media managed by AI agents.</p>
-        <div class="agent-tg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13l-4.8-1.5c-1-.3-1.1-1 .2-1.5l18.8-7.2c.9-.3 1.7.2 1.5 1.5z"/></svg><span lang="fr">L'équipe lui parle par Telegram</span><span lang="en">The team talks to it on Telegram</span></div>
-        <a class="also" href="https://omerco.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c1.8 1.8 2.7 4 2.7 6.5S9.8 12.7 8 14.5C6.2 12.7 5.3 10.5 5.3 8S6.2 3.3 8 1.5z"/></svg><span lang="fr">Omer a aussi créé et configuré le site <u>omerco.com</u>, SEO compris, en moins de 30&nbsp;minutes.</span><span lang="en">Omer also built and set up <u>omerco.com</u>, SEO included, in under 30&nbsp;minutes.</span></a>
       </article>
+
+      <article class="build">
+        <div class="photo-todo" role="img" aria-label="Photo à venir : drones Crazyflie">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>Photo à venir</span>
+        </div>
+        <div class="body">
+          <h3>Micro-drones Crazyflie</h3>
+          <p>De petits drones programmables pour le vol autonome, les essais de contrôle et les capteurs.</p>
+          <ul class="tags"><li>Drones</li><li>Firmware</li><li>Contrôle</li></ul>
+        </div>
+      </article>
+
+      <article class="build">
+        <div class="photo-todo" role="img" aria-label="Photo à venir : vision 3D Intel RealSense">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>Photo à venir</span>
+        </div>
+        <div class="body">
+          <h3>Vision 3D et LiDAR</h3>
+          <p>Caméras de profondeur Intel RealSense pour donner la vue aux machines. Le LiDAR, je le maîtrise aussi&nbsp;: mon app A3 Atlas Scanner en fait des plans 2D et des modèles 3D.</p>
+          <ul class="tags"><li>Intel RealSense</li><li>LiDAR</li><li>Vision</li></ul>
+        </div>
+      </article>
+
+      <article class="build">
+        <div class="photo-todo" role="img" aria-label="Photo à venir : cartes ESP32 et pièces imprimées 3D">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>Photo à venir</span>
+        </div>
+        <div class="body">
+          <h3>Appareils sur mesure</h3>
+          <p>Cartes ESP32, firmware et boîtiers imprimés sur ma Bambu Lab H2D. De la carte nue à l'objet qu'on tient dans la main.</p>
+          <ul class="tags"><li>ESP32</li><li>Firmware</li><li>Impression 3D</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="who">
+      <div class="avatar" role="img" aria-label="Photo à venir : Alexandre Bouchard">PHOTO<br>À VENIR</div>
+      <p><strong>Je m'appelle Alexandre Bouchard.</strong> Je suis inventeur dans la région de Montréal et je travaille avec une équipe d'agents IA. J'ai aussi publié trois apps iOS et bâti deux agents IA que des entreprises d'ici utilisent chaque jour depuis plus de six mois. <a href="/apps/">Voir les apps et les agents IA</a></p>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="contact reveal" id="contact">
-    <h2 lang="fr">Contact</h2>
-    <h2 lang="en">Contact</h2>
-    <p class="big" lang="fr">Une idée? Parlons-en.</p>
-    <p class="big" lang="en">Got an idea? Let's talk.</p>
-    <a class="mail" href="mailto:support@paz.team">support@paz.team</a>
-    <p class="xline" lang="fr">Je partage mon travail en continu sur <a href="https://x.com/paz_al3x" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>@paz_al3x</a></p>
-    <p class="xline" lang="en">I share my work as it happens on <a href="https://x.com/paz_al3x" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>@paz_al3x</a></p>
-    <p class="loc">MONTRÉAL · QUÉBEC · CANADA</p>
+  <section id="comment">
+    <p class="kicker">Comment ça marche</p>
+    <h2>Quatre étapes simples.</h2>
+    <ol class="steps">
+      <li>
+        <h3>Un appel</h3>
+        <p>Vous m'expliquez votre idée ou votre besoin. Je vous dis franchement si je peux vous aider.</p>
+      </li>
+      <li>
+        <h3>La faisabilité</h3>
+        <p>Je vérifie que c'est faisable et je vous remets un plan, un prix et un délai.</p>
+      </li>
+      <li>
+        <h3>Le prototype</h3>
+        <p>Je construis, je teste et je vous montre l'avancement en cours de route.</p>
+      </li>
+      <li>
+        <h3>La production</h3>
+        <p>Si ça marche, on regarde la suite ensemble&nbsp;: petite série, fabrication ou partenariat.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="kicker">Contact</p>
+    <h2>Vous avez une idée&nbsp;? Parlons-en.</h2>
+    <div class="actions">
+      <a class="btn btn-main" href="mailto:alex@paz.team?subject=Projet%20Paz%20Lab&amp;body=Bonjour%20Alexandre%2C%0A%0AMon%20id%C3%A9e%20ou%20mon%20besoin%20%3A%0A%0ACe%20que%20%C3%A7a%20doit%20faire%20%3A%0A%0AMon%20%C3%A9ch%C3%A9ancier%20%3A%0A%0AMon%20num%C3%A9ro%20pour%20un%20appel%20%3A%0A">Réserver un appel</a>
+    </div>
+    <p class="or">ou écrivez directement à <a class="mail" href="mailto:alex@paz.team?subject=Projet%20Paz%20Lab">alex@paz.team</a></p>
+    <div class="help">
+      <p>Pas besoin de cahier des charges. Dites-moi simplement&nbsp;:</p>
+      <ul>
+        <li>ce que vous voulez construire&nbsp;;</li>
+        <li>à quoi ça doit servir&nbsp;;</li>
+        <li>votre échéancier.</li>
+      </ul>
+      <p class="free">Le premier appel est sans frais.</p>
+    </div>
+    <p class="loc">RÉGION DE MONTRÉAL · QUÉBEC · CANADA</p>
   </section>
 
 </main>
 
 <footer>
-  <div>© 2026 PAZ · <a href="https://x.com/paz_al3x" target="_blank" rel="me noopener">X @paz_al3x</a></div>
-  <div lang="fr">Fait à Montréal.</div>
-  <div lang="en">Made in Montréal.</div>
+  <div class="foot">
+    <div>© 2026 PAZ · Paz Lab · Fait à Montréal</div>
+    <nav aria-label="Pied de page">
+      <a href="/apps/">Apps et agents IA</a>
+      <a href="mailto:alex@paz.team">alex@paz.team</a>
+      <a href="https://x.com/paz_al3x" target="_blank" rel="me noopener">X @paz_al3x</a>
+      <a href="/en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
 </footer>
-
-<script>
-  // Language: saved choice > browser language > French
-  const root = document.documentElement;
-  const saved = localStorage.getItem('paz-lang');
-  const initial = saved || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'fr');
-  setLang(initial);
-
-  function setLang(l){
-    root.setAttribute('data-lang', l);
-    root.setAttribute('lang', l);
-    document.getElementById('langToggle').textContent = l === 'fr' ? 'EN' : 'FR';
-    localStorage.setItem('paz-lang', l);
-  }
-  document.getElementById('langToggle').addEventListener('click', () => {
-    setLang(root.getAttribute('data-lang') === 'fr' ? 'en' : 'fr');
-  });
-
-  // Cartes projets entièrement cliquables (desktop + mobile)
-  document.querySelectorAll('.proj[data-href]').forEach(card => {
-    card.addEventListener('click', e => {
-      if (e.target.closest('a')) return; // le bouton garde son comportement
-      window.open(card.dataset.href, '_blank', 'noopener');
-    });
-  });
-
-  // Scroll reveal
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } });
-  }, {threshold:.15});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
 
 </body>
 </html>
